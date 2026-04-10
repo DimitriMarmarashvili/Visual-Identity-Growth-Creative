@@ -1,0 +1,17 @@
+<svg width="1600" height="2200" viewBox="0 0 1600 2200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1600" height="2200" fill="#090712"/>
+  <rect x="58" y="58" width="1484" height="2084" rx="40" fill="url(#panel)" fill-opacity="0.18" stroke="rgba(255,255,255,0.12)"/>
+  <circle cx="1160" cy="446" r="260" fill="#8B5CF6" fill-opacity="0.24"/>
+  <rect x="162" y="202" width="1276" height="1616" rx="32" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.08)"/>
+  <text x="162" y="1710" fill="#F3C86B" font-family="Manrope, Arial, sans-serif" font-size="34" font-weight="700" letter-spacing="8" text-anchor="start">POSTER PLACEHOLDER 01</text>
+  <text x="162" y="1828" fill="#F3F0FF" font-family="Syne, Arial, sans-serif" font-size="110" font-weight="700" letter-spacing="-2" text-anchor="start">REPLACE WITH</text>
+  <text x="162" y="1940" fill="#F3F0FF" font-family="Syne, Arial, sans-serif" font-size="110" font-weight="700" letter-spacing="-2" text-anchor="start">FLAGSHIP POSTER</text>
+  <text x="162" y="2042" fill="rgba(243,240,255,0.7)" font-family="Manrope, Arial, sans-serif" font-size="34" font-weight="500" letter-spacing="1.2" text-anchor="start">Prepared for a real high-resolution poster key visual.</text>
+  <defs>
+    <linearGradient id="panel" x1="164" y1="130" x2="1416" y2="2050" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#49A6FF"/>
+      <stop offset="0.5" stop-color="#8B5CF6"/>
+      <stop offset="1" stop-color="#F3C86B"/>
+    </linearGradient>
+  </defs>
+</svg>

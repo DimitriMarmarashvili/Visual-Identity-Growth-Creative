@@ -1,0 +1,16 @@
+<svg width="1920" height="1200" viewBox="0 0 1920 1200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1200" fill="#090712"/>
+  <rect x="54" y="54" width="1812" height="1092" rx="34" fill="url(#panel)" fill-opacity="0.16" stroke="rgba(255,255,255,0.12)"/>
+  <circle cx="1510" cy="292" r="178" fill="#8B5CF6" fill-opacity="0.22"/>
+  <rect x="126" y="144" width="1668" height="634" rx="28" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.08)"/>
+  <text x="126" y="924" fill="#F3C86B" font-family="Manrope, Arial, sans-serif" font-size="32" font-weight="700" letter-spacing="8" text-anchor="start">BANNER PLACEHOLDER 01</text>
+  <text x="126" y="1028" fill="#F3F0FF" font-family="Syne, Arial, sans-serif" font-size="94" font-weight="700" letter-spacing="-2" text-anchor="start">REPLACE WITH AD SUITE</text>
+  <text x="126" y="1122" fill="rgba(243,240,255,0.7)" font-family="Manrope, Arial, sans-serif" font-size="32" font-weight="500" letter-spacing="1.2" text-anchor="start">Ideal for sportsbook, retention, acquisition, or promo banner systems.</text>
+  <defs>
+    <linearGradient id="panel" x1="130" y1="120" x2="1788" y2="1098" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#49A6FF"/>
+      <stop offset="0.46" stop-color="#8B5CF6"/>
+      <stop offset="1" stop-color="#F3C86B"/>
+    </linearGradient>
+  </defs>
+</svg>

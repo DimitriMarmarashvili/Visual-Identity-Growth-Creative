@@ -1,0 +1,18 @@
+<svg width="1600" height="2200" viewBox="0 0 1600 2200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1600" height="2200" fill="#090712"/>
+  <rect x="58" y="58" width="1484" height="2084" rx="40" fill="url(#panel)" fill-opacity="0.16" stroke="rgba(255,255,255,0.12)"/>
+  <path d="M162 456C162 304.139 285.139 181 437 181H1162C1313.86 181 1437 304.139 1437 456V942H162V456Z" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.1)"/>
+  <path d="M223 1096L1380 1096" stroke="#49A6FF" stroke-opacity="0.32" stroke-width="2"/>
+  <text x="162" y="1256" fill="#F3C86B" font-family="Manrope, Arial, sans-serif" font-size="34" font-weight="700" letter-spacing="8" text-anchor="start">POSTER PLACEHOLDER 02</text>
+  <text x="162" y="1372" fill="#F3F0FF" font-family="Syne, Arial, sans-serif" font-size="104" font-weight="700" letter-spacing="-2" text-anchor="start">ADD TOURNAMENT,</text>
+  <text x="162" y="1482" fill="#F3F0FF" font-family="Syne, Arial, sans-serif" font-size="104" font-weight="700" letter-spacing="-2" text-anchor="start">BONUS, OR SEASONAL</text>
+  <text x="162" y="1592" fill="#F3F0FF" font-family="Syne, Arial, sans-serif" font-size="104" font-weight="700" letter-spacing="-2" text-anchor="start">CAMPAIGN VISUAL</text>
+  <text x="162" y="1718" fill="rgba(243,240,255,0.7)" font-family="Manrope, Arial, sans-serif" font-size="34" font-weight="500" letter-spacing="1.2" text-anchor="start">Replace preview and full image paths separately if needed.</text>
+  <defs>
+    <linearGradient id="panel" x1="220" y1="166" x2="1374" y2="2038" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F3C86B"/>
+      <stop offset="0.42" stop-color="#49A6FF"/>
+      <stop offset="1" stop-color="#8B5CF6"/>
+    </linearGradient>
+  </defs>
+</svg>

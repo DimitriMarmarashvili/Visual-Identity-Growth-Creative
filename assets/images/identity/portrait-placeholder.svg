@@ -1,0 +1,25 @@
+<svg width="1200" height="1500" viewBox="0 0 1200 1500" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="1500" fill="#090712"/>
+  <rect x="50" y="50" width="1100" height="1400" rx="56" fill="url(#panel)" fill-opacity="0.14" stroke="rgba(255,255,255,0.12)"/>
+  <circle cx="600" cy="520" r="190" fill="url(#head)" fill-opacity="0.18" stroke="#F3C86B" stroke-opacity="0.3"/>
+  <path d="M340 1170C340 1026.41 456.411 910 600 910C743.589 910 860 1026.41 860 1170V1260H340V1170Z" fill="url(#body)" fill-opacity="0.22" stroke="#49A6FF" stroke-opacity="0.28"/>
+  <path d="M434 512C434 419.217 509.217 344 602 344C694.783 344 770 419.217 770 512V566C770 658.783 694.783 734 602 734C509.217 734 434 658.783 434 566V512Z" fill="#141124" stroke="rgba(255,255,255,0.14)"/>
+  <text x="600" y="132" fill="#F3C86B" font-family="Manrope, Arial, sans-serif" font-size="38" font-weight="700" letter-spacing="7.6" text-anchor="middle">REPLACE WITH YOUR PORTRAIT</text>
+  <text x="600" y="1380" fill="#F3F0FF" font-family="Syne, Arial, sans-serif" font-size="70" font-weight="700" letter-spacing="-2" text-anchor="middle">PREMIUM IDENTITY IMAGE</text>
+  <text x="600" y="1438" fill="rgba(243,240,255,0.68)" font-family="Manrope, Arial, sans-serif" font-size="28" font-weight="500" letter-spacing="1.2" text-anchor="middle">Swap this SVG for a real portrait or key visual.</text>
+  <defs>
+    <linearGradient id="panel" x1="110" y1="112" x2="1030" y2="1388" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#49A6FF"/>
+      <stop offset="0.45" stop-color="#8B5CF6"/>
+      <stop offset="1" stop-color="#F3C86B"/>
+    </linearGradient>
+    <linearGradient id="head" x1="410" y1="352" x2="780" y2="692" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8B5CF6"/>
+      <stop offset="1" stop-color="#49A6FF"/>
+    </linearGradient>
+    <linearGradient id="body" x1="354" y1="934" x2="844" y2="1276" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8B5CF6"/>
+      <stop offset="1" stop-color="#49A6FF"/>
+    </linearGradient>
+  </defs>
+</svg>
